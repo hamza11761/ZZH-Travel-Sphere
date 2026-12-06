@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: rgb(240, 244, 246);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    margin-left: 430px;
+    color: #0b3954;
+    margin-top: 50px;
+}
+h2{
+    color: #0b3954;
+}
+#exp{
+    margin-left: 300px;
+}
+.container{
+    font-size: 16px;
+    width: 1190px;
+    background-color: white;
+    padding-left: 35px;
+    padding-right: 80px;
+    margin-top: 50px;
+    margin-left:40px;
+    padding-bottom: 35px;
+    padding-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0,0.15);
+}
+#story{
+     color: #0b3954;
+}
+.container2{
+    display:flex;
+    column-gap:33px;
+    justify-content: center;
+    align-items: center;
+
+}
+.items{
+    font-size: 16px;
+    height: 390px;
+    width :370px ;
+    margin-top:30px;
+    background-color: white;
+    border:0px solid black;
+    border-radius: 10px;
+    padding-left: 30px;
+    padding-right: 20px;
+    padding-top: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0,0.15);
+}
+header {
+    background-color: #0b3954;
+    color: #ffffff;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#main-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 25.6px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ff9f1c;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ffffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover{
+    color: #ff9f1c;
+}
+
+
+
+
+
+footer {
+    background-color: #0b3954;
+    color: #e0e6ed;
+    text-align: center;
+    padding: 25px 5%;
+    margin-top: 50px;
+}
